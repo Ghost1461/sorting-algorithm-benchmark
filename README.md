@@ -132,14 +132,3 @@ sorting-algorithm-benchmark/
 ├── .gitignore
 └── README.md
 ```
-
-## Academic Context
-
-Individual university assignment by **Taha Buğra Küçükenez**.
-
-For this retrospective portfolio version, the original sorting algorithms
-were retained except for the recursion-depth improvement to Quick Sort.
-The repetitive console driver was consolidated, file validation and batch
-execution were added, and output correctness is automatically checked.
-The original report's measurements remain separate from new runs.
-The course handout, compiled class files and original report are excluded.
